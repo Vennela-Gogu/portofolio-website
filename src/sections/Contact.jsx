@@ -1,9 +1,44 @@
 function Contact() {
   return (
-    <section className="p-10">
-      <h2 className="text-4xl font-bold mb-4">Contact</h2>
+    <section
+      id="contact"
+      className="py-24 px-6 max-w-6xl mx-auto"
+    >
+      <h2 className="text-4xl font-bold mb-8 text-cyan-400">
+        Contact
+      </h2>
 
-      <p>Email: vennelagogu06@gmail.com</p>
+      <div className="space-y-4 text-lg text-gray-300">
+
+        <p>
+          Email: vennelagogu06@gmail.com
+        </p>
+
+        <p>
+          GitHub:
+          {" "}
+          <a
+            href="https://github.com/Vennela-Gogu"
+            target="_blank"
+            className="text-cyan-400"
+          >
+            github.com/Vennela-Gogu
+          </a>
+        </p>
+
+        <p>
+          LinkedIn:
+          {" "}
+          <a
+            href="https://www.linkedin.com/in/vennela-gogu-0507142b6"
+            target="_blank"
+            className="text-cyan-400"
+          >
+            linkedin.com/in/vennela-gogu
+          </a>
+        </p>
+
+      </div>
     </section>
   );
 }

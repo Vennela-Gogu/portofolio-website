@@ -1,7 +1,7 @@
 function Footer() {
   return (
-    <footer className="p-5 text-center bg-gray-900">
-      <p>© 2026 Vennela Gogu</p>
+    <footer className="border-t border-gray-800 py-6 text-center text-gray-500">
+      © 2026 Vennela Gogu. All rights reserved.
     </footer>
   );
 }

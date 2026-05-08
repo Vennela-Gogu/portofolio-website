@@ -1,20 +1,39 @@
+const skills = [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "React",
+  "Tailwind CSS",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "Python",
+  "SQL",
+  "Git",
+  "GitHub",
+];
+
 function Skills() {
   return (
-    <section className="p-10">
-      <h2 className="text-4xl font-bold mb-4">Skills</h2>
+    <section
+      id="skills"
+      className="py-24 px-6 max-w-6xl mx-auto"
+    >
+      <h2 className="text-4xl font-bold mb-12 text-cyan-400">
+        Skills
+      </h2>
 
-      <div className="flex gap-4 flex-wrap">
-        <span className="bg-gray-800 px-4 py-2 rounded">
-          React
-        </span>
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
 
-        <span className="bg-gray-800 px-4 py-2 rounded">
-          Node.js
-        </span>
+        {skills.map((skill, index) => (
+          <div
+            key={index}
+            className="bg-gray-900 border border-gray-700 p-6 rounded-xl text-center hover:border-cyan-400 transition"
+          >
+            {skill}
+          </div>
+        ))}
 
-        <span className="bg-gray-800 px-4 py-2 rounded">
-          MongoDB
-        </span>
       </div>
     </section>
   );
