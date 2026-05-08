@@ -1,0 +1,139 @@
+# Portfolio Content Planning
+
+---
+
+# 1. HERO SECTION
+
+## Name
+
+Vennela Gogu
+
+## Role / Title
+
+Full Stack Developer
+
+## Short Tagline
+
+I build responsive full stack applications with modern UI, backend functionality, and smooth user experiences.
+
+## Primary CTA Button
+
+View My Work
+
+## Secondary CTA Button (Optional)
+
+Contact Me
+
+---
+
+# 2. ABOUT SECTION
+
+## About Me Paragraph
+
+I am a passionate Full Stack Developer who enjoys building responsive, scalable, and user-friendly web applications. I work with both frontend and backend technologies and continuously improve my skills in React, Tailwind CSS, JavaScript, Python, and database concepts. I have worked on projects such as BookNest, an AI-powered chatbot, and a Mini SQL Database Engine in Python, which helped me strengthen both UI development and backend logic implementation. I enjoy creating clean interfaces, smooth animations, and efficient application architectures. My goal is to become a skilled software developer and build impactful real-world applications.
+
+---
+
+# 3. SKILLS SECTION
+
+## Frontend Skills
+
+* HTML
+* CSS
+* JavaScript
+* React
+* Tailwind CSS
+* Responsive Design
+
+## Tools & Technologies
+
+* Git
+* GitHub
+* VS Code
+* Vite
+* Framer Motion
+* Python
+* SQL
+
+## Additional Skills
+
+* UI/UX Basics
+* Problem Solving
+* Component-Based Architecture
+
+---
+
+# 4. PROJECTS SECTION
+
+## Project 1 - BookNest
+
+### Description
+
+BookNest is a web application designed to organize and manage books efficiently. It provides a clean and responsive interface for users to browse and manage book-related information.
+
+### Tech Stack
+
+* React
+* CSS
+* JavaScript
+
+### GitHub Link
+
+[https://github.com/Vennela-Gogu/Book-Nest.git](https://github.com/Vennela-Gogu/Book-Nest.git)
+
+---
+
+## Project 2 - AI Chatbot
+
+### Description
+
+An AI-powered chatbot application designed to provide interactive conversations and intelligent responses through a clean and responsive user interface. The project focuses on frontend interaction, smooth user experience, and API-based communication.
+
+### Tech Stack
+
+* React
+* JavaScript
+* CSS
+* API Integration
+
+### GitHub Link
+
+[https://github.com/Vennela-Gogu/Offline-Customer-Support-Chatbot-with-Ollama-and-Llama-3.2.git](https://github.com/Vennela-Gogu/Offline-Customer-Support-Chatbot-with-Ollama-and-Llama-3.2.git)
+
+---
+
+## Project 3 - Mini SQL Database Engine in Python
+
+### Description
+
+A mini SQL database engine built using Python that supports basic database operations such as creating tables, inserting records, and querying data. The project demonstrates understanding of database concepts and backend logic implementation.
+
+### Tech Stack
+
+* Python
+* SQL Concepts
+* File Handling
+* Object-Oriented Programming
+
+### GitHub Link
+
+[https://github.com/Vennela-Gogu/mini_sql_engine.git](https://github.com/Vennela-Gogu/mini_sql_engine.git)
+
+---
+
+# 5. CONTACT SECTION
+
+## Email
+
+[vennelagogu06@gmail.com](mailto:vennelagogu06@gmail.com)
+
+## GitHub
+
+[https://github.com/Vennela-Gogu](https://github.com/Vennela-Gogu)
+
+## LinkedIn
+
+[https://www.linkedin.com/in/vennela-gogu-0507142b6](https://www.linkedin.com/in/vennela-gogu-0507142b6)
+
+---
+
