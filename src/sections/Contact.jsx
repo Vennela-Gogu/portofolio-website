@@ -1,8 +1,12 @@
+import { motion } from "framer-motion";
+import { fadeInUp } from "../utils/animations";
 function Contact() {
   return (
-    <section
+    <motion.section
       id="contact"
       className="py-24 px-6 max-w-6xl mx-auto"
+      variants={fadeInUp}
+whileHover={{ scale: 1.03 }}
     >
       <h2 className="text-4xl font-bold mb-8 text-cyan-400">
         Contact
@@ -39,7 +43,7 @@ function Contact() {
         </p>
 
       </div>
-    </section>
+    </motion.section>
   );
 }
 

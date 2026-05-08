@@ -1,3 +1,8 @@
+import { motion } from "framer-motion";
+import {
+  fadeInUp,
+  staggerContainer,
+} from "../utils/animations";
 const skills = [
   "HTML",
   "CSS",
@@ -23,18 +28,25 @@ function Skills() {
         Skills
       </h2>
 
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <motion.div
+  className="grid grid-cols-2 md:grid-cols-4 gap-6"
+  variants={staggerContainer}
+  initial="hidden"
+  whileInView="visible"
+  viewport={{ once: true }}
+>
 
         {skills.map((skill, index) => (
-          <div
+          <motion.div
             key={index}
             className="bg-gray-900 border border-gray-700 p-6 rounded-xl text-center hover:border-cyan-400 transition"
+            variants={fadeInUp}
           >
             {skill}
-          </div>
+          </motion.div>
         ))}
 
-      </div>
+      </motion.div>
     </section>
   );
 }

@@ -8,11 +8,11 @@ function Navbar() {
         </h1>
 
         <ul className="flex gap-6 text-sm md:text-base">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#home" aria-label="Go to Home page">Home</a></li>
+          <li><a href="#about" aria-label="Go to About section">About</a></li>
+          <li><a href="#skills" aria-label="Go to Skills section">Skills</a></li>
+          <li><a href="#projects" aria-label="Go to Projects section">Projects</a></li>
+          <li><a href="#contact" aria-label="Go to Contact section">Contact</a></li>
         </ul>
 
       </div>
